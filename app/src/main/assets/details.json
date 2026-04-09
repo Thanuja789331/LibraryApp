@@ -1,0 +1,74 @@
+{
+  "books": [
+    {
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "isbn": "9780061122415",
+      "description": "A journey of a young shepherd discovering his destiny.",
+      "cover": "image1.jpg"
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "isbn": "9780735211292",
+      "description": "A guide to building good habits and breaking bad ones.",
+      "cover": "image2.jpg"
+    },
+    {
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert Kiyosaki",
+      "isbn": "9781612680194",
+      "description": "Lessons about money, investing, and financial literacy.",
+      "cover": "image3.jpg"
+    },
+    {
+      "title": "The Power of Now",
+      "author": "Eckhart Tolle",
+      "isbn": "9781577314806",
+      "description": "A spiritual guide to living in the present moment.",
+      "cover": "image4.jpg"
+    },
+    {
+      "title": "Think and Grow Rich",
+      "author": "Napoleon Hill",
+      "isbn": "9781585424337",
+      "description": "Classic book on success and personal achievement.",
+      "cover": "image5.jpg"
+    },
+    {
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": "J.K. Rowling",
+      "isbn": "9780439708180",
+      "description": "A young wizard begins his magical journey.",
+      "cover": "image6.jpg"
+    },
+    {
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "isbn": "9780547928227",
+      "description": "Bilbo Baggins goes on an unexpected adventure.",
+      "cover": "image7.jpg"
+    },
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "isbn": "9780451524935",
+      "description": "A dystopian novel about surveillance and control.",
+      "cover": "image8.jpg"
+    },
+    {
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "isbn": "9780060935467",
+      "description": "A story of justice and racial inequality.",
+      "cover": "image9.jpg"
+    },
+    {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "isbn": "9780857197689",
+      "description": "Understanding how people think about money.",
+      "cover": "image10.jpg"
+    }
+  ]
+}

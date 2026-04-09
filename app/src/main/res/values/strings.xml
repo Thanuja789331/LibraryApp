@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MyPicturesProject</string>
+    <string name="caption1">Statement 1</string>
+    <string name="caption2">Statement 2</string>
+    <string name="caption3">Statement 3</string>
+    <string name="caption4">Statement 4</string>
+    <string name="caption5">Statement 5</string>
+    <string name="caption6">Statement 6</string>
+    <string name="caption7">Statement 7</string>
+    <string name="caption8">Statement 8</string>
+    <string name="caption9">Statement 9</string>
+    <string name="caption10">Statement 10</string>
+</resources>
